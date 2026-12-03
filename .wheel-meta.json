@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1077,
+  "structure": "umbrella",
+  "slug": "westernsydneykitchenrenovation-157",
+  "project": "kitchen-renovations-western-sydney-common-mistakes-768a3c1081ac",
+  "parent_t1_ref": "westernsydneykitchenrenovation-015",
+  "node_role": "buffer",
+  "money_target": "westernsydneykitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations western sydney common mistakes",
+  "intended_url": "https://sitesau.github.io/westernsydneykitchenrenovation-157/",
+  "tier": "T2",
+  "writeback_nonce": "b66eea38282e72de",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/westernsydneykitchenrenovation-015/kitchen-renovations-western-sydney.html",
+      "anchor": "kitchen renovations western sydney explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
